@@ -1,0 +1,28 @@
+public class Main
+{
+	public static int mat(int a, int b)
+	{
+		int big=Math.max(a,b);
+		int small=Math.min(a,b);
+		int s = big;
+		while(true)
+		{
+			if (big%small==0)
+				break;
+			big=big+s;
+		}
+		return big;
+	}
+	public static void main(String[] args)
+	{
+		int []a= {37,28,19,45,67,82,55,100};
+		int lcm=a[0];
+		{
+			for(int i=0; i<7; i++)
+			{
+				lcm=mat(lcm,a[i]);
+			}
+		}
+		System.out.println("THE LCM IS :"+lcm);
+	}
+}
